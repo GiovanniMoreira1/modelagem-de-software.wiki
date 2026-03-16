@@ -94,13 +94,13 @@
 
 ---
 
-| **Identificação** | UC-09 - Exportar lista oficial |
+| **Identificação** | UC-09 - Exportar relatório |
 |-------------------|-------|
 | **Função** | Permitir exportar os dados oficiais de exibição e vendas |
 | **Atores** | Administrador |
 | **Pré-condição** | Dados de sessões e vendas disponíveis no sistema |
 | **Pós-condição** | Lista oficial exportada com sucesso |
-| **Fluxo principal** | 1. O administrador acessa a funcionalidade Exportar lista oficial.<br>2. O sistema prepara os dados necessários.<br>3. O sistema gera o arquivo de exportação.<br>4. O sistema confirma a exportação dos dados. |
+| **Fluxo principal** | 1. O administrador acessa a funcionalidade Exportar relatório.<br>2. O sistema prepara os dados necessários.<br>3. O sistema gera o arquivo de exportação.<br>4. O sistema confirma a exportação dos dados. |
 | **Fluxo Alternativo** | 3a. O administrador pode selecionar o formato de exportação do arquivo. |
 | **Fluxo Exceção** | 4a. Caso ocorra falha na exportação, o sistema informa erro. |
 
