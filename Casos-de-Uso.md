@@ -116,7 +116,7 @@
 | **Fluxo Alternativo** | 3a. O administrador pode aplicar filtros para visualizar o relatório. |
 | **Fluxo Exceção** | 4a. Caso o relatório esteja indisponível, o sistema informa erro. |
 
+<img width="912" height="677" alt="Screenshot 2026-03-17 at 19 26 34" src="https://github.com/user-attachments/assets/1ea4a560-b1ee-4754-970f-361cd85ef2db" />
 
 
-<img width="759" height="677" alt="Screenshot 2026-03-11 at 19 36 04" src="https://github.com/user-attachments/assets/1a029231-d1cf-4afd-a5ba-aa7d2103a778" />
 
