@@ -1,1 +1,1 @@
-<img width="1200" height="800" alt="diagrama de classe" src="https://github.com/user-attachments/assets/c6a54c4c-5018-4114-8983-32488a0217be" />
+<img width="786" height="720" alt="Screenshot 2026-04-14 at 20 19 44" src="https://github.com/user-attachments/assets/38f7a5de-6ed3-4089-859a-169c8a7e3915" />
