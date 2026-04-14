@@ -21,3 +21,12 @@
 <h3> Classe Usuário </h3>
 
 <img width="431" height="599" alt="Screenshot 2026-04-14 at 20 07 51" src="https://github.com/user-attachments/assets/3565ff46-b310-4c58-8d21-4e78b9a99357" />
+
+<h3> Classe Cliente </h3>
+
+<img width="434" height="673" alt="Screenshot 2026-04-14 at 20 12 02" src="https://github.com/user-attachments/assets/84f00b0d-1302-47aa-90ab-43c670679013" />
+
+<h3> Classe Administrador </h3>
+
+<img width="939" height="609" alt="Screenshot 2026-04-14 at 20 13 01" src="https://github.com/user-attachments/assets/9543cc6b-8504-4ed4-a9f6-864fd46f6c49" />
+
