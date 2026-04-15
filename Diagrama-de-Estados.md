@@ -30,3 +30,10 @@
 
 <img width="939" height="609" alt="Screenshot 2026-04-14 at 20 13 01" src="https://github.com/user-attachments/assets/9543cc6b-8504-4ed4-a9f6-864fd46f6c49" />
 
+<h3> Classe Assento </h3>
+
+<img width="778" height="771" alt="image" src="https://github.com/user-attachments/assets/ffa5ece6-9b17-4113-b701-b184ba0666ec" />
+
+<h3> Classe Sala </h3>
+
+<img width="983" height="652" alt="image" src="https://github.com/user-attachments/assets/e936fbf0-5ecc-4ef9-bb7e-014af8b0bb8a" />
